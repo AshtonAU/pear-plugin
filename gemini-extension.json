@@ -1,0 +1,21 @@
+{
+  "name": "pear",
+  "version": "1.2.1",
+  "description": "Connect Gemini CLI to your calendars, mail, contacts and Microsoft To Do through Pear.",
+  "mcpServers": {
+    "pear": {
+      "httpUrl": "https://pearmcp.com/api/mcp",
+      "headers": {
+        "Authorization": "Bearer ${PEAR_API_KEY}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "Pear API key",
+      "description": "Your private API key from Pear Settings.",
+      "envVar": "PEAR_API_KEY",
+      "sensitive": true
+    }
+  ]
+}

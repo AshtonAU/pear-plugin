@@ -18,7 +18,7 @@ Hosted MCP tools · iCloud and Microsoft 365 Calendar, Contacts, Mail and tasks 
 
 ## What is Pear?
 
-Pear is a hosted MCP server that connects Claude Code and other MCP clients to Apple iCloud and Microsoft 365. With iCloud you get Calendar, Contacts, Mail and legacy CalDAV reminder data. With Microsoft 365 you get Outlook Calendar, Outlook Mail, Contacts and Microsoft To Do. Ask Claude to check your schedule, create events, look up contacts, read inbox context and find meeting times through natural language. Google Workspace is coming soon.
+Pear is a hosted MCP server that connects Claude Code and other MCP clients to Apple iCloud and Microsoft 365. With iCloud you get Calendar, Contacts, Mail and legacy CalDAV reminder data. With Microsoft 365 you get Outlook Calendar, Outlook Mail, Contacts and Microsoft To Do. Ask Claude to check your schedule, create events, look up contacts, read inbox context and find meeting times through natural language. Gmail connects with a Google app password for mail only. Google sign-in for Calendar, Tasks and send-only Gmail is coming soon.
 
 **Apple Reminders limitation:** On iCloud, Pear cannot access Apple's upgraded Reminders store. Reminder operations apply only to legacy data still exposed through CalDAV `VTODO`; a successful Calendar connection does not prove current reminders are available. Reconnecting iCloud or changing an app-specific password cannot remove this protocol limitation. See [Apple Reminders compatibility](https://pearmcp.com/chatgpt-reminders).
 
@@ -31,6 +31,18 @@ Pear is a hosted MCP server that connects Claude Code and other MCP clients to A
 ```
 
 Works on **macOS, Linux, and Windows**. iCloud uses CalDAV/CardDAV for Calendar, legacy reminders and Contacts, plus IMAP/SMTP for Mail; Microsoft 365 uses Microsoft Graph. No Apple hardware or local server required.
+
+## Gemini CLI
+
+Connect an account at [Pear](https://pearmcp.com/dashboard) and create a private API key in Settings. Install the extension from the public repository:
+
+```sh
+gemini extensions install https://github.com/AshtonAU/pear-plugin
+```
+
+Enter your key in Gemini CLI's private **Pear API key** prompt. Run `gemini extensions list` to check the installation and `gemini mcp list` to see Pear. The extension connects directly to the hosted server over Streamable HTTP.
+
+[Setup for Zed, Raycast, VS Code, Goose, Windsurf, Devin and Cline](docs/mcp-clients.md)
 
 ## Cursor editor plugin
 
@@ -71,7 +83,7 @@ claude mcp add --transport http pear https://pearmcp.com/api/mcp \
 
 **Option C — OpenClaw Skill:**
 ```bash
-clawhub install ashtonau/pear-apple
+clawhub install @ashtonau/pear-apple
 ```
 
 ### 4. Verify

@@ -1,6 +1,6 @@
 ---
 name: Pear - iCloud and Microsoft 365 Calendar, Contacts, Mail & Tasks
-description: Apple iCloud and Microsoft 365 Calendar, Contacts, Mail, Microsoft To Do and legacy iCloud CalDAV reminders through Pear hosted MCP tools. Upgraded Apple Reminders are not supported. Tool availability depends on the connected account and permissions.
+description: Use iCloud and Microsoft 365 calendars, contacts and mail, Microsoft To Do, Gmail, and legacy iCloud CalDAV reminders through Pear. Upgraded Apple Reminders are not supported. Tool availability depends on the connected account and permissions.
 homepage: https://pearmcp.com
 metadata:
   openclaw:
@@ -15,7 +15,7 @@ metadata:
 
 # Pear — iCloud and Microsoft 365
 
-Pear provides hosted MCP access to Apple iCloud and Microsoft 365. With iCloud: Calendar, Contacts, Mail and legacy CalDAV reminder data (Calendar and legacy reminders use CalDAV, Contacts use CardDAV, Mail uses IMAP/SMTP). With Microsoft 365: Outlook Calendar, Outlook Mail, Contacts and Microsoft To Do through Microsoft Graph. Tools are prefixed with `pear_`. Apple's upgraded Reminders store is not accessible through this connection. When more than one account is connected, call `pear_provider_status` and pass the chosen `provider` and `accountId` explicitly; Apple uses `accountId: "apple"`.
+Pear provides hosted MCP access to Apple iCloud and Microsoft 365. With iCloud: Calendar, Contacts, Mail and legacy CalDAV reminder data (Calendar and legacy reminders use CalDAV, Contacts use CardDAV, Mail uses IMAP/SMTP). With Microsoft 365: Outlook Calendar, Outlook Mail, Contacts and Microsoft To Do through Microsoft Graph. Gmail connects with a Google app password and provides mail only. Tools are prefixed with `pear_`. Apple's upgraded Reminders store is not accessible through this connection. When more than one account is connected, call `pear_provider_status` and pass the chosen `provider` and `accountId` explicitly; Apple uses `accountId: "apple"`.
 
 The visible tool subset depends on connected providers, granted scopes, account readiness, plan, and enabled capabilities. Discover tools and their current schemas from the connected client before calling them. The examples below are not a complete or guaranteed tool catalogue; follow the write-approval workflow exposed by the connection. See the [current tool reference](https://pearmcp.com/mcp-tools).
 
